@@ -63,6 +63,40 @@ export const projects = [
     },
   },
   {
+    id: 14,
+    title: "Bruno Schnauzers LLC",
+    category: "Sitio institucional bilingüe",
+    year: "2026",
+    role: "Diseño y desarrollo",
+    location: "Ocala, Florida",
+    featured: true,
+    shortDescription:
+      "Web bilingüe (EN/ES) para un criadero familiar de Schnauzers miniatura AKC/ACA en Ocala.",
+    longDescription: [
+      "Proyecto desarrollado para ",
+      JRA,
+      ". ",
+      { href: "https://brunoschnauzersllc.com/", label: "Bruno Schnauzers LLC" },
+      " es un programa familiar en Ocala, Florida: Schnauzers miniatura criados en casa, con foco en salud, temperamento y registros AKC/ACA. Diseñé y desarrollé un sitio bilingüe que ordena cachorros, familia, salud, políticas y el camino de adopción — tipografía serif, fotografía fuerte y una experiencia clara en desktop y mobile para familias que buscan su próximo Bruno.",
+    ],
+    technologies: ["WordPress", "HTML + CSS", "JavaScript", "UX/UI", "i18n"],
+    ...deviceSet("bruno-schnauzers"),
+    link: "https://brunoschnauzersllc.com/",
+    en: {
+      category: "Bilingual institutional site",
+      role: "Design & development",
+      shortDescription:
+        "Bilingual (EN/ES) site for a family Miniature Schnauzer breeding program (AKC/ACA) in Ocala.",
+      longDescription: [
+        "Project built for ",
+        JRA,
+        ". ",
+        { href: "https://brunoschnauzersllc.com/", label: "Bruno Schnauzers LLC" },
+        " is a family program in Ocala, Florida: home-raised Miniature Schnauzers with a focus on health, temperament and AKC/ACA registration. I designed and built a bilingual site that organizes puppies, family, health, policies and the adoption path — serif type, strong photography and a clear desktop/mobile experience for families looking for their next Bruno.",
+      ],
+    },
+  },
+  {
     id: 12,
     title: "Iocus Juguetes",
     category: "E-commerce",

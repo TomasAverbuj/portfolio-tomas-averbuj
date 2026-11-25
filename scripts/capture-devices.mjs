@@ -64,6 +64,11 @@ const shots = [
     waitMs: 4500,
   },
   {
+    name: "bruno-schnauzers",
+    url: "https://brunoschnauzersllc.com/",
+    waitMs: 4500,
+  },
+  {
     name: "admilink",
     url: "https://admi-link.vercel.app/login",
     waitMs: 3500,
