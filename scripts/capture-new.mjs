@@ -7,7 +7,6 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.resolve(__dirname, "../public/images/work");
 
 const shots = [
-  { name: "nekodev", url: "https://www.nekodev.com.ar/", scrolls: [0, 900, 1800], dumpText: true },
   { name: "iocus", url: "https://www.iocusarteenjuguetes.com.ar/", scrolls: [0, 800, 1600] },
 ];
 

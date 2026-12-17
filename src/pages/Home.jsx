@@ -206,16 +206,7 @@ export default function Home() {
             />
             <Reveal delay={0.1}>
               <p className="mt-8 text-lg text-paper/65 max-w-3xl leading-relaxed">
-                {h.whoP1a}{" "}
-                <a
-                  href="https://www.nekodev.com.ar/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-paper font-medium hover:text-white"
-                >
-                  NekoDev
-                </a>
-                {h.whoP1b}
+                {h.whoP1a}
               </p>
             </Reveal>
             <Reveal delay={0.16}>

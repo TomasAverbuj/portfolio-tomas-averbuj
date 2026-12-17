@@ -13,13 +13,6 @@ const outDir = path.resolve(__dirname, "../public/images/work");
  */
 const shots = [
   {
-    name: "nekodev",
-    url: "https://www.nekodev.com.ar/",
-    themeGate: "Modo Día",
-    scrolls: [0, 700, 1500],
-    waitMs: 4500,
-  },
-  {
     name: "iocus",
     url: "https://www.iocusarteenjuguetes.com.ar/",
     scrolls: [0, 750, 1500],

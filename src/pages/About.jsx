@@ -94,11 +94,7 @@ export default function About() {
         <div className="lg:col-span-8 min-w-0">
           <p className="eyebrow mb-4">{a.who}</p>
           <p className="text-paper/70 leading-relaxed text-lg max-w-3xl">
-            {a.p1a}{" "}
-            <a href="https://www.nekodev.com.ar/" target="_blank" rel="noreferrer" className="text-paper hover:text-white">
-              NekoDev
-            </a>{" "}
-            {a.p1b}
+            {a.p1}
           </p>
           <p className="mt-6 text-paper/70 leading-relaxed max-w-3xl">
             {a.p2a}{" "}

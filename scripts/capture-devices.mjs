@@ -12,9 +12,8 @@ const outDir = path.resolve(__dirname, "../public/images/work");
  */
 const shots = [
   {
-    name: "nekodev",
-    url: "https://www.nekodev.com.ar/",
-    themeGate: "Modo Día",
+    name: "bruno-schnauzers",
+    url: "https://brunoschnauzersllc.com/",
     waitMs: 4500,
   },
   {
@@ -61,11 +60,6 @@ const shots = [
   {
     name: "yr-brows",
     url: "https://yrbrowsbeauty.com/",
-    waitMs: 4500,
-  },
-  {
-    name: "bruno-schnauzers",
-    url: "https://brunoschnauzersllc.com/",
     waitMs: 4500,
   },
   {

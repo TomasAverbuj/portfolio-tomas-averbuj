@@ -38,31 +38,6 @@ export function localizeProjects(list, lang = "es") {
 
 export const projects = [
   {
-    id: 11,
-    title: "NekoDev",
-    category: "Estudio — diseño y desarrollo",
-    year: "2025",
-    role: "Co-fundador y desarrollo",
-    location: "Buenos Aires",
-    featured: true,
-    shortDescription:
-      "Estudio de diseño y desarrollo a medida en React. Co-fundado con Luna Bianchi para marcas de Argentina y el resto del mundo.",
-    longDescription:
-      "NekoDev es el estudio creativo que armamos con Luna Bianchi. Ella desde el diseño gráfico; yo desde el desarrollo full stack. El sitio del estudio es React a medida — interfaz propia, motion y un recorte de piezas (Iocus Juguetes, LeveleAr, Nai Nai). Desde ahí tomamos clientes: institucionales, e-commerce y productos a medida, en React, Next.js o WordPress según lo que el proyecto pida.",
-    technologies: ["React", "JavaScript", "Next.js", "Diseño a medida", "UX/UI", "Branding"],
-    ...deviceSet("nekodev"),
-    link: "https://www.nekodev.com.ar/",
-    en: {
-      category: "Studio — design & development",
-      role: "Co-founder & development",
-      shortDescription:
-        "Custom React design-and-dev studio. Co-founded with Luna Bianchi for brands in Argentina and beyond.",
-      longDescription:
-        "NekoDev is the creative studio we built with Luna Bianchi — she on graphic design, me on full-stack development. The studio site is custom React: own UI, motion, and a selection of work (Iocus Juguetes, LeveleAr, Nai Nai). From there we take clients: institutional, e-commerce and custom products — React, Next.js or WordPress depending on the brief.",
-      technologies: ["React", "JavaScript", "Next.js", "Custom design", "UX/UI", "Branding"],
-    },
-  },
-  {
     id: 14,
     title: "Bruno Schnauzers LLC",
     category: "Sitio institucional bilingüe",
@@ -107,7 +82,7 @@ export const projects = [
     shortDescription:
       "Tienda online de plazas Pikler Montessori, juguetes y alquiler para eventos infantiles.",
     longDescription:
-      "Iocus lleva plazas blandas y juguetes Montessori a eventos y a la casa. El e-commerce organiza colecciones (cositas locas, juegos, plazas blandas), destaca los más vendidos y deja un contacto claro para pedidos personalizados. Lo desarrollamos hace poco desde NekoDev: catálogo, narrativa de marca y una compra pensada para celular.",
+      "Iocus lleva plazas blandas y juguetes Montessori a eventos y a la casa. El e-commerce organiza colecciones (cositas locas, juegos, plazas blandas), destaca los más vendidos y deja un contacto claro para pedidos personalizados. Lo desarrollé hace poco: catálogo, narrativa de marca y una compra pensada para celular.",
     technologies: ["WordPress", "WooCommerce", "HTML + CSS", "JavaScript", "UX/UI"],
     ...deviceSet("iocus"),
     link: "https://www.iocusarteenjuguetes.com.ar/",
@@ -117,7 +92,7 @@ export const projects = [
       shortDescription:
         "Online store for Montessori Pikler soft play, toys, and kids’ event rentals.",
       longDescription:
-        "Iocus brings soft play and Montessori toys to events and homes. The e-commerce organizes collections, highlights bestsellers and makes custom orders easy. Built recently with NekoDev: catalog, brand story and a mobile-first checkout.",
+        "Iocus brings soft play and Montessori toys to events and homes. The e-commerce organizes collections, highlights bestsellers and makes custom orders easy. Built recently: catalog, brand story and a mobile-first checkout.",
     },
   },
   {
